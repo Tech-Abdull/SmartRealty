@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Color Palette */
+  --old-rose: #c78283;
+  --misty-rose: #FAEFF1;
+  --dun: #d7bea8;
+  --rosy-brown: #b49286;
+  --eggplant: #744253;
+}
+
+body {
+background-color: #fff;
+}
+
+/* Custom utility classes for the color palette */
+.bg-old-rose { background-color: var(--old-rose); }
+.bg-misty-rose { background-color: var(--misty-rose); }
+.bg-dun { background-color: var(--dun); }
+.bg-rosy-brown { background-color: var(--rosy-brown); }
+.bg-eggplant { background-color: var(--eggplant); }
+
+.text-old-rose { color: var(--old-rose); }
+.text-misty-rose { color: var(--misty-rose); }
+.text-dun { color: var(--dun); }
+.text-rosy-brown { color: var(--rosy-brown); }
+.text-eggplant { color: var(--eggplant); }
+
+.border-old-rose { border-color: var(--old-rose); }
+.border-misty-rose { border-color: var(--misty-rose); }
+.border-dun { border-color: var(--dun); }
+.border-rosy-brown { border-color: var(--rosy-brown); }
+.border-eggplant { border-color: var(--eggplant); }
