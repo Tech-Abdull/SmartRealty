@@ -34,7 +34,7 @@ app.use(cors({
   origin: [
     'http://localhost:5173', // Development
     'https://smart-realty.vercel.app', // Production Vercel domain
-    'https://smartrealty.onrender.com' // Your Render domain
+ // Your Render domain
   ],
   credentials: true, // Allow cookies
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
